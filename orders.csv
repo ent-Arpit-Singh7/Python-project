@@ -1,0 +1,11 @@
+﻿order_id,customer_id,amount,status,order_date
+1001,C01,Rs.1250,Delivered,2026-10-01
+1002,C02,Rs.899,Delivered,2026-10-02
+1003,C01,Rs.2499,Cancelled,2026-10-03
+1002,C02,Rs.899,Delivered,2026-10-02
+1004,C04,Rs.560,Returned,2026-10-05
+1005,C03,,Delivered,2026-10-06
+1006,C05,Rs.3200,Delivered,2026-10-07
+1007,C02,Rs.450,Cancelled,2026-10-08
+1008,C06,Rs.1780,Delivered,2026-10-09
+1009,C04,Rs.999,Delivered,2026-10-10

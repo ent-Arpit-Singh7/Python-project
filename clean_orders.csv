@@ -1,0 +1,10 @@
+order_id,customer_id,amount,status,order_date,name,city
+1001,C01,1250,Delivered,2026-10-01,Asha,Shimla
+1002,C02,899,Delivered,2026-10-02,Bilal,Solan
+1003,C01,2499,Cancelled,2026-10-03,Asha,Shimla
+1004,C04,560,Returned,2026-10-05,Dev,Shimla
+1005,C03,1250,Delivered,2026-10-06,Charu,Unknown
+1006,C05,3200,Delivered,2026-10-07,Esha,Chandigarh
+1007,C02,450,Cancelled,2026-10-08,Bilal,Solan
+1008,C06,1780,Delivered,2026-10-09,Unknown,Unknown
+1009,C04,999,Delivered,2026-10-10,Dev,Shimla
